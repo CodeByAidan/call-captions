@@ -3,7 +3,7 @@
 # newer CUDA, update gpu.WINDOWS_CUDA_WHEELS to match.
 faster-whisper==1.2.1
 ctranslate2==4.8.3
-PySide6-Essentials==6.12.0
+PySide6-Essentials==6.12.1
 numpy
 nvidia-ml-py
 comtypes
